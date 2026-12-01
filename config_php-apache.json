@@ -1,0 +1,15 @@
+
+{
+  "projectName": "ceciestuntest",
+  "repositoryUrl": "https://github.com/elielicopter/ceciestuntest",
+  "runtime": {
+    "name": "php",
+    "version": "8.3"
+  },
+  "framework": {
+    "name": "none"
+  },
+  "webserver": {
+    "name": "apache"
+  }
+}

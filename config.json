@@ -1,0 +1,7 @@
+{
+  "projectName": "monreact",
+  "repositoryUrl": "https://github.com/AlexH69/monreact",
+  "runtime": { "name": "javascript", "version": "22" },
+  "framework": { "name": "react" },
+  "webserver": { "name": "nginx" }
+}
