@@ -1,0 +1,6 @@
+{
+  "projectName": "test_angular",
+  "repositoryUrl": "https://github.com/Nhatson69/3Olen-Jeu-GO.git",
+  "framework": { "name": "angular" },
+  "webserver": { "name": "nginx" }
+}

@@ -1,0 +1,7 @@
+{
+  "projectName": "test_symfony",
+  "repositoryUrl": "https://gitlab.com/3olen-cdwfs/symfony_recette.git",
+  "framework": { "name": "symfony" },
+  "webserver": { "name": "nginx" },
+  "runtime": { "name": "php", "version": "8.4" }
+}
